@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Math Table Generator & Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Math Table Generator</h1>
+
+  <div class="section">
+    <input type="text" id="numberInput" placeholder="Enter a number up to 10000" />
+    <div class="buttons">
+      <button onclick="generateTables()">Generate Tables</button>
+      <button onclick="resetAll()">Reset</button>
+    </div>
+    <div class="error" id="errorMsg"></div>
+    <div class="tables" id="tablesContainer"></div>
+  </div>
+
+  <div class="section calculator">
+    <h2>Basic Calculator</h2>
+    <input type="text" id="calcNum1" placeholder="Enter number 1" />
+    <input type="text" id="calcNum2" placeholder="Enter number 2" />
+    <div class="buttons">
+      <button onclick="calculate('+')">+</button>
+      <button onclick="calculate('-')">−</button>
+      <button onclick="calculate('*')">×</button>
+      <button onclick="calculate('/')">÷</button>
+    </div>
+    <div class="result" id="calcResult"></div>
+    <div class="error" id="calcError"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
